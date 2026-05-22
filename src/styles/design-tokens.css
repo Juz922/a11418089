@@ -1,0 +1,54 @@
+:root {
+    /* Core Colors */
+    --color-base-lapis: #0a1628;
+    --color-teal-shadow: #0d3b3e;
+    --color-accent-teal: #14b8a6;
+    --color-silver-metallic: #c0c0c0;
+
+    /* Text */
+    --color-text-primary: #e8e8e8;
+    --color-text-secondary: #8a9bb5;
+
+    /* Glass */
+    --glass-bg: rgba(10, 22, 40, 0.65);
+    --glass-border: rgba(192, 192, 192, 0.15);
+    --glass-blur: 12px;
+
+    /* Shadows */
+    --shadow-ornate: 0 4px 20px rgba(0, 0, 0, 0.4);
+
+    /* Grid */
+    --grid-unit: 8px;
+
+    /* Light Mode */
+    --color-light-warm: #fdf6e3;
+    --color-light-warm-text: #3b3024;
+}
+
+/* backdrop-filter utility */
+.geometric-container {
+    background: var(--glass-bg);
+    backdrop-filter: blur(var(--glass-blur));
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-ornate);
+    clip-path: polygon(
+        0 0,
+        calc(100% - 16px) 0,
+        100% 16px,
+        100% 100%,
+        16px 100%,
+        0 calc(100% - 16px)
+    );
+}
+
+.silver-gradient-line {
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--color-silver-metallic),
+        transparent
+    );
+    margin: 8px 0;
+}

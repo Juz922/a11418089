@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Inter:wght@300;400;500;600&display=swap');
+@import './styles/design-tokens.css';
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Noto Sans TC', sans-serif;
+    background-color: var(--color-base-lapis);
+    color: var(--color-text-primary);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+body.light-mode {
+    --color-base-lapis: #fdf6e3;
+    --color-text-primary: #3b3024;
+    --color-text-secondary: #6b5c4f;
+    --glass-bg: rgba(253, 246, 227, 0.7);
+    --glass-border: rgba(180, 160, 130, 0.3);
+    --color-silver-metallic: #8a7a6a;
+}
+
+::-webkit-scrollbar {
+    width: 4px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--glass-border);
+}
+
+#root {
+    min-height: 100vh;
+}

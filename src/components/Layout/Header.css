@@ -1,0 +1,38 @@
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 32px;
+    margin: 10px;
+}
+
+.header-title {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+}
+
+.header-title h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-silver-metallic);
+    letter-spacing: 4px;
+}
+
+.header-title span {
+    font-size: 0.85rem;
+    color: var(--color-accent-teal);
+    opacity: 0.7;
+}
+
+.header-stats {
+    display: flex;
+    gap: 24px;
+    font-size: 0.8rem;
+    color: var(--color-text-secondary);
+}
+
+.header-stats .stat-value {
+    color: var(--color-accent-teal);
+    font-weight: 600;
+}

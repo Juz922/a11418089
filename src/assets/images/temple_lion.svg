@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="temple-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a1a1a"/>
+      <stop offset="100%" style="stop-color:#3a2a1a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#temple-bg)"/>
+  <!-- Temple entrance -->
+  <rect x="100" y="50" width="200" height="200" fill="#4a3a2a" opacity="0.4"/>
+  <rect x="120" y="80" width="160" height="170" fill="#3a2a1a" opacity="0.6"/>
+  <!-- Pillars -->
+  <rect x="110" y="70" width="15" height="180" fill="#6a5a4a"/>
+  <rect x="275" y="70" width="15" height="180" fill="#6a5a4a"/>
+  <!-- Roof -->
+  <polygon points="90,70 200,30 310,70" fill="#5a4a3a"/>
+  <!-- Lion base -->
+  <rect x="140" y="210" width="50" height="20" fill="#7a6a5a" rx="2"/>
+  <!-- Lion body -->
+  <ellipse cx="165" cy="195" rx="22" ry="18" fill="#8a7a6a"/>
+  <!-- Lion head -->
+  <circle cx="165" cy="172" r="16" fill="#9a8a7a"/>
+  <!-- Mane -->
+  <circle cx="155" cy="165" r="6" fill="#7a6a5a"/>
+  <circle cx="175" cy="165" r="6" fill="#7a6a5a"/>
+  <circle cx="165" cy="158" r="6" fill="#7a6a5a"/>
+  <!-- Eyes -->
+  <circle cx="160" cy="172" r="2" fill="#2a1a1a"/>
+  <circle cx="170" cy="172" r="2" fill="#2a1a1a"/>
+  <!-- Mouth -->
+  <ellipse cx="165" cy="180" rx="5" ry="3" fill="#5a3a2a"/>
+  <!-- Second lion -->
+  <rect x="220" y="210" width="50" height="20" fill="#7a6a5a" rx="2"/>
+  <ellipse cx="245" cy="195" rx="22" ry="18" fill="#8a7a6a"/>
+  <circle cx="245" cy="172" r="16" fill="#9a8a7a"/>
+  <circle cx="235" cy="165" r="6" fill="#7a6a5a"/>
+  <circle cx="255" cy="165" r="6" fill="#7a6a5a"/>
+  <circle cx="245" cy="158" r="6" fill="#7a6a5a"/>
+  <circle cx="240" cy="172" r="2" fill="#2a1a1a"/>
+  <circle cx="250" cy="172" r="2" fill="#2a1a1a"/>
+  <ellipse cx="245" cy="180" rx="5" ry="3" fill="#5a3a2a"/>
+  <!-- Steps -->
+  <rect x="130" y="230" width="140" height="8" fill="#5a4a3a"/>
+  <rect x="125" y="238" width="150" height="8" fill="#4a3a2a"/>
+  <rect x="120" y="246" width="160" height="8" fill="#3a2a1a"/>
+  <!-- Title -->
+  <text x="200" y="280" text-anchor="middle" fill="#c0c0c0" font-family="sans-serif" font-size="18" letter-spacing="4">口述歷史</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a2a3a"/>
+      <stop offset="100%" style="stop-color:#2a3a4a"/>
+    </linearGradient>
+    <linearGradient id="well" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8a7a6a"/>
+      <stop offset="100%" style="stop-color:#5a4a3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <!-- Ground -->
+  <rect x="0" y="200" width="400" height="100" fill="#3a4a3a" opacity="0.6"/>
+  <!-- Well body -->
+  <ellipse cx="200" cy="200" rx="70" ry="20" fill="#4a3a2a"/>
+  <rect x="130" y="140" width="140" height="60" fill="url(#well)" rx="3"/>
+  <ellipse cx="200" cy="140" rx="70" ry="20" fill="#9a8a7a"/>
+  <ellipse cx="200" cy="140" rx="55" ry="14" fill="#1a2a3a"/>
+  <!-- Posts -->
+  <rect x="145" y="80" width="8" height="70" fill="#6a5a4a"/>
+  <rect x="247" y="80" width="8" height="70" fill="#6a5a4a"/>
+  <!-- Beam -->
+  <rect x="140" y="75" width="120" height="8" fill="#7a6a5a" rx="2"/>
+  <!-- Rope and bucket -->
+  <line x1="200" y1="83" x2="200" y2="120" stroke="#a09080" stroke-width="2"/>
+  <rect x="190" y="120" width="20" height="15" fill="#5a6a5a" rx="2"/>
+  <!-- Title -->
+  <text x="200" y="270" text-anchor="middle" fill="#c0c0c0" font-family="sans-serif" font-size="18" letter-spacing="4">空間結構</text>
+</svg>
